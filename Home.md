@@ -11,7 +11,7 @@ Welcome to the ndfd wiki!
 
 Listing involves retrieving the locations where data may be available.  The table below shows an (incomplete and) brief tally of what you can list and the location and resolution info you must provide.
 
-[list-resources](https://github.com/BigelowLab/ndfd/blob/master/inst/images/ndfd-list.png)
+![list-resources](https://github.com/BigelowLab/ndfd/blob/master/inst/images/ndfd-list.png)
 
 ```R
 # list the data locations within a bounding box
