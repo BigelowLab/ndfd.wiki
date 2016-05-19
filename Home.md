@@ -25,7 +25,7 @@ X <- NDFD(my_list)
 
 **Retrieving data** with `query_this(...)`
 
-[retrieve-data](https://github.com/BigelowLab/ndfd/blob/master/inst/images/ndfd-query.png)
+![retrieve-data](https://github.com/BigelowLab/ndfd/blob/master/inst/images/ndfd-query.png)
 
 #### What comes back?
 
