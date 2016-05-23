@@ -37,7 +37,7 @@ We have three time layouts ```k-p24h-n7-1 k-p24h-n7-2 k-p3h-n10-3```  From Secti
 
   +id   `1` sequential number used to keep the layout keys unique 
 
-The DWMLDataRefClass has a method for extracting time-layout values and transforming to POSIXct values.
+The DWMLDataRefClass has a method for extracting time-layout values and transforming to POSIXct values (UTC).
 
 ```R
 tl <- X$data$get_time_layout()
