@@ -3,7 +3,9 @@ Welcome to the ndfd wiki!
 #### Handy Links
 [RESTful API](http://graphical.weather.gov/xml/rest.php)
 
-[Elements](http://graphical.weather.gov/xml/docs/elementInputNames.php)
+[DWML Elements](http://graphical.weather.gov/xml/docs/elementInputNames.php)
+
+[DWML Design](http://graphical.weather.gov/xml/mdl/XML/Design/MDL_XML_Design.pdf)
 
 #### Retrieving information
 
