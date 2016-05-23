@@ -27,7 +27,7 @@ X
 #      Dew Point Temperature, type = dew point, units = Fahrenheit, time_layout = k-p3h-n10-3
 #  [ no latLonList element ] 
 ``` 
-We have three time layouts ```k-p24h-n7-1 k-p24h-n7-2 k-p3h-n10-3```  From Section 5.3.2 we see...
+We have three time layouts **k-p24h-n7-1 k-p24h-n7-2 k-p3h-n10-3**  but we'll decode only **k-p24h-n7-1** From Section 5.3.2 we see...
 
   +key `k` stands for key  
 
